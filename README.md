@@ -16,6 +16,7 @@ My Java programming and Data Structures & Algorithms learning journey.
 - Subarrays
 - 2D Arrays and Matrices
 - Bit Manipulation
+- Object-Oriented Programming (OOPs)
 
 ## Folder Structure
 
@@ -26,6 +27,7 @@ My Java programming and Data Structures & Algorithms learning journey.
 - `Arrays/` – Array problems and algorithms
 - `2D_Arrays/` – 2D array problems
 - `Bit_Manipulation/` – Bitwise operations and bit manipulation problems
+- `OOPs/` – Object-oriented programming concepts and practice problems
 
 ## Language
 
