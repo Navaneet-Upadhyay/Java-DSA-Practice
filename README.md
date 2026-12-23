@@ -18,6 +18,7 @@ My Java programming and Data Structures & Algorithms learning journey.
 - Bit Manipulation
 - Object-Oriented Programming (OOPs)
 - Recursion
+- Recursion (Part 2)
 
 ## Folder Structure
 
@@ -30,6 +31,7 @@ My Java programming and Data Structures & Algorithms learning journey.
 - `Bit_Manipulation/` – Bitwise operations and bit manipulation problems
 - `OOPs/` – Object-oriented programming concepts and practice problems
 - `Recursion/` – Recursive functions and problem-solving techniques
+- `Recursion_2/` – Recursion concepts and practice problems (Part 2)
 
 ## Language
 
