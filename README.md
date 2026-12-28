@@ -19,6 +19,7 @@ My Java programming and Data Structures & Algorithms learning journey.
 - Object-Oriented Programming (OOPs)
 - Recursion
 - Recursion (Part 2)
+- Divide and Conquer
 
 ## Folder Structure
 
@@ -32,6 +33,7 @@ My Java programming and Data Structures & Algorithms learning journey.
 - `OOPs/` – Object-oriented programming concepts and practice problems
 - `Recursion/` – Recursive functions and problem-solving techniques
 - `Recursion_2/` – Recursion concepts and practice problems (Part 2)
+- `Divide_Conquer/` – Divide and conquer algorithms and problems
 
 ## Language
 
