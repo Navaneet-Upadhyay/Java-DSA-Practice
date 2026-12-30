@@ -20,6 +20,7 @@ My Java programming and Data Structures & Algorithms learning journey.
 - Recursion
 - Recursion (Part 2)
 - Divide and Conquer
+- Backtracking
 
 ## Folder Structure
 
@@ -34,6 +35,7 @@ My Java programming and Data Structures & Algorithms learning journey.
 - `Recursion/` – Recursive functions and problem-solving techniques
 - `Recursion_2/` – Recursion concepts and practice problems (Part 2)
 - `Divide_Conquer/` – Divide and conquer algorithms and problems
+- `BackTracking/` – Recursion-based backtracking problems and solutions
 
 ## Language
 
